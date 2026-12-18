@@ -3,7 +3,7 @@
 // Permite que la app funcione 100% offline
 // ═══════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'ajedrez-ciro-v1';
+const CACHE_NAME = 'ajedrez-ciro-v2';
 const FILES_TO_CACHE = [
   './',
   './ajedrez_liviano_ciro.html',
