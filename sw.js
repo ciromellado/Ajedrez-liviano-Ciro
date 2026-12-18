@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ajedrez-ciro-v1';
+const CACHE_NAME = 'ajedrez-ciro-v2';
 const ASSETS = [
   './',
   './index.html',
